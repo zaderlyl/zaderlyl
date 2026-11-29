@@ -24,7 +24,7 @@
     "id": "chore-commit",
     "tier": 0,
     "desc": "I did a little housekeeping! 🧹",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/2740b2d725b7814ad8e113ced540387379129d59\">2740b2d</a>: chore: Fusionne main dans feature/sql-tables",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/24ceb5bcc555fa65a07e65b8ca94f039089643ae\">24ceb5b</a>: chore: Fusionne main dans feature/html-projet-41",
     "image": "https://my-badges.github.io/my-badges/chore-commit.png"
   },
   {
@@ -38,7 +38,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"de\".",
-    "body": "My favorite commit message words are:\n\n1. de (used 2392 times)\n2. le (used 1765 times)\n3. la (used 1555 times)\n4. les (used 1123 times)\n5. et (used 1100 times)",
+    "body": "My favorite commit message words are:\n\n1. de (used 2413 times)\n2. le (used 1797 times)\n3. la (used 1567 times)\n4. les (used 1139 times)\n5. et (used 1117 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -73,7 +73,7 @@
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/65b0f438122c5dbd01435f1c057ee3688d2c6995\">65b0f43</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/465466a9a6a9194442eb0d1814da40102a0211a7\">465466a</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/6b8ad10b05f5a485492c50045454d6cacfdaa5dc\">6b8ad10</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/8366c6b0173a91360b0fa91476bf69b83bb7c229\">8366c6b</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/8b265073b216760c4cd9fc76bc5debbfdcb80780\">8b26507</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/2562ef091e75e522fe933d61220922d5661fc731\">2562ef0</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/4a3d510c3852680b5f80acf3ec6213c73999712a\">4a3d510</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/73a1fd50421b73a5fdf61391abcde09bb012fe51\">73a1fd5</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/bdc96f540f01940861454e4ec417530fabd069e6\">bdc96f5</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/09f793e75f491aa595e94290e6bb96de108e726f\">09f793e</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/3e57b7ec2d18acbc40fefd4d190a36fec5926913\">3e57b7e</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/3949a846709d604444e2c40fa0c9464dd8506510\">3949a84</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
@@ -136,7 +136,7 @@
     "id": "fix-3",
     "tier": 2,
     "desc": "I did 3 sequential fixes.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/8a909485fdb84faa8f2413d8975ec868edebefc1\">8a90948</a>: fix: Clarifie l'utilisation des niveaux de titres dans le cours HTML\n- <a href=\"https://github.com/zaderlyl/piscine/commit/342721b731d53dd6b0b4649c11861c0b8e13fc98\">342721b</a>: fix: Corrige les notions et simplifie l'énoncé de l'exercice sur le squelette HTML\n- <a href=\"https://github.com/zaderlyl/piscine/commit/93a25b5c8d7b2ce7db4e255716ff2d6a9a61fe58\">93a25b5</a>: fix: Corrige des erreurs de syntaxe et améliore les commentaires dans le code",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/6157aeb7ee656065eca8f938319c6eeffee2919a\">6157aeb</a>: fix: Impose de remplacer le titre par défaut dans l'exo HTML 03\n- <a href=\"https://github.com/zaderlyl/piscine/commit/7d3d9dcc9807992121bf880d680d58b07d781202\">7d3d9dc</a>: fix: Clarifie le titre et le cours de l'exo HTML 02\n- <a href=\"https://github.com/zaderlyl/piscine/commit/de926e3dec1aaed6da290f59a096e0a7420f486b\">de926e3</a>: fix: Vérifie une balise dans le body de l'exo HTML 01",
     "image": "https://my-badges.github.io/my-badges/fix-3.png"
   },
   {

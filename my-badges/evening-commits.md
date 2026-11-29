@@ -4,12 +4,12 @@
 
 Commits:
 
-- <a href="https://github.com/zaderlyl/piscine/commit/65b0f438122c5dbd01435f1c057ee3688d2c6995">65b0f43</a>
-- <a href="https://github.com/zaderlyl/piscine/commit/465466a9a6a9194442eb0d1814da40102a0211a7">465466a</a>
-- <a href="https://github.com/zaderlyl/piscine/commit/6b8ad10b05f5a485492c50045454d6cacfdaa5dc">6b8ad10</a>
-- <a href="https://github.com/zaderlyl/piscine/commit/8366c6b0173a91360b0fa91476bf69b83bb7c229">8366c6b</a>
-- <a href="https://github.com/zaderlyl/piscine/commit/8b265073b216760c4cd9fc76bc5debbfdcb80780">8b26507</a>
-- <a href="https://github.com/zaderlyl/piscine/commit/2562ef091e75e522fe933d61220922d5661fc731">2562ef0</a>
+- <a href="https://github.com/zaderlyl/piscine/commit/4a3d510c3852680b5f80acf3ec6213c73999712a">4a3d510</a>
+- <a href="https://github.com/zaderlyl/piscine/commit/73a1fd50421b73a5fdf61391abcde09bb012fe51">73a1fd5</a>
+- <a href="https://github.com/zaderlyl/piscine/commit/bdc96f540f01940861454e4ec417530fabd069e6">bdc96f5</a>
+- <a href="https://github.com/zaderlyl/piscine/commit/09f793e75f491aa595e94290e6bb96de108e726f">09f793e</a>
+- <a href="https://github.com/zaderlyl/piscine/commit/3e57b7ec2d18acbc40fefd4d190a36fec5926913">3e57b7e</a>
+- <a href="https://github.com/zaderlyl/piscine/commit/3949a846709d604444e2c40fa0c9464dd8506510">3949a84</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
