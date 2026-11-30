@@ -4,9 +4,9 @@
 
 Commits:
 
-- <a href="https://github.com/zaderlyl/piscine/commit/6157aeb7ee656065eca8f938319c6eeffee2919a">6157aeb</a>: fix: Impose de remplacer le titre par défaut dans l'exo HTML 03
-- <a href="https://github.com/zaderlyl/piscine/commit/7d3d9dcc9807992121bf880d680d58b07d781202">7d3d9dc</a>: fix: Clarifie le titre et le cours de l'exo HTML 02
-- <a href="https://github.com/zaderlyl/piscine/commit/de926e3dec1aaed6da290f59a096e0a7420f486b">de926e3</a>: fix: Vérifie une balise dans le body de l'exo HTML 01
+- <a href="https://github.com/zaderlyl/piscine/commit/dee273f9911884f9d77b5e14f008c8a1b846ffb3">dee273f</a>: fix: Documente l'exo ouvert par défaut
+- <a href="https://github.com/zaderlyl/piscine/commit/eb4d4d1ff931e38287a2607b5522897e8261bc65">eb4d4d1</a>: fix: Attend la progression du serveur avant de choisir l'exo
+- <a href="https://github.com/zaderlyl/piscine/commit/37228400d02e57d1ae05539413de6e6c31cb239c">3722840</a>: fix: Ouvre le premier exo non réussi par défaut
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
