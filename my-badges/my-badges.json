@@ -38,7 +38,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"de\".",
-    "body": "My favorite commit message words are:\n\n1. de (used 2441 times)\n2. le (used 1821 times)\n3. la (used 1604 times)\n4. les (used 1151 times)\n5. et (used 1129 times)",
+    "body": "My favorite commit message words are:\n\n1. de (used 2448 times)\n2. le (used 1830 times)\n3. la (used 1608 times)\n4. les (used 1160 times)\n5. et (used 1134 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -128,8 +128,8 @@
   {
     "id": "cafe-commit",
     "tier": 0,
-    "desc": "I pushed a commit with \"cafe\" once.",
-    "body": "- <a href=\"https://github.com/zaderlyl/sans-couleurs/commit/2a90156e31513dcafe6f3160c74c2a292ef5e6ce\">2a90156e31513d<strong>cafe</strong>6f3160c74c2a292ef5e6ce</a>",
+    "desc": "I pushed a commit with \"cafe\" 2 times.",
+    "body": "- <a href=\"https://github.com/zaderlyl/piscine/commit/32dbbf265a80836084faadcafea4d600640753d2\">32dbbf265a80836084faad<strong>cafe</strong>a4d600640753d2</a>\n- <a href=\"https://github.com/zaderlyl/sans-couleurs/commit/2a90156e31513dcafe6f3160c74c2a292ef5e6ce\">2a90156e31513d<strong>cafe</strong>6f3160c74c2a292ef5e6ce</a>",
     "image": "https://my-badges.github.io/my-badges/cafe-commit.png"
   },
   {
