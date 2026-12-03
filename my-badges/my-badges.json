@@ -24,7 +24,7 @@
     "id": "chore-commit",
     "tier": 0,
     "desc": "I did a little housekeeping! 🧹",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/24ceb5bcc555fa65a07e65b8ca94f039089643ae\">24ceb5b</a>: chore: Fusionne main dans feature/html-projet-41",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime/commit/3ad6c01b4f93f4e737f5e24c58ce01e9bf4e1950\">3ad6c01</a>: chore: Fusionne origin/main dans main",
     "image": "https://my-badges.github.io/my-badges/chore-commit.png"
   },
   {
@@ -38,7 +38,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"de\".",
-    "body": "My favorite commit message words are:\n\n1. de (used 2448 times)\n2. le (used 1830 times)\n3. la (used 1608 times)\n4. les (used 1160 times)\n5. et (used 1134 times)",
+    "body": "My favorite commit message words are:\n\n1. de (used 2466 times)\n2. le (used 1854 times)\n3. la (used 1619 times)\n4. les (used 1169 times)\n5. et (used 1146 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -101,7 +101,7 @@
     "id": "fix-2",
     "tier": 1,
     "desc": "I did 2 sequential fixes.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/dcbae29946bcf29e1d1fa7d708b9316a4059bd4d\">dcbae29</a>: fix: Corrige la casse de la fonction lireExo\n- <a href=\"https://github.com/zaderlyl/piscine/commit/efc893c576a24f6e2808c6f8fe3c9c94f88b1bed\">efc893c</a>: fix: Corrige des erreurs typographiques et améliore la fonction de lecture des sections",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime/commit/9acdb288b69606b100fae80117bf64fc92ae34f7\">9acdb28</a>: fix: Corrige le header à 1100 px et l'accessibilité des tuiles\n- <a href=\"https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime/commit/32550b75d544f9c7c2f4e300d2dc2de77e4c153e\">32550b7</a>: fix: Rend lisibles les états de panne et ajoute un bouton Réessayer",
     "image": "https://my-badges.github.io/my-badges/fix-2.png"
   },
   {
@@ -128,8 +128,8 @@
   {
     "id": "cafe-commit",
     "tier": 0,
-    "desc": "I pushed a commit with \"cafe\" 2 times.",
-    "body": "- <a href=\"https://github.com/zaderlyl/piscine/commit/32dbbf265a80836084faadcafea4d600640753d2\">32dbbf265a80836084faad<strong>cafe</strong>a4d600640753d2</a>\n- <a href=\"https://github.com/zaderlyl/sans-couleurs/commit/2a90156e31513dcafe6f3160c74c2a292ef5e6ce\">2a90156e31513d<strong>cafe</strong>6f3160c74c2a292ef5e6ce</a>",
+    "desc": "I pushed a commit with \"cafe\" 3 times.",
+    "body": "- <a href=\"https://github.com/zaderlyl/piscine/commit/28412b23cafef032249207d6577dfe34d3951c7a\">28412b23<strong>cafe</strong>f032249207d6577dfe34d3951c7a</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/32dbbf265a80836084faadcafea4d600640753d2\">32dbbf265a80836084faad<strong>cafe</strong>a4d600640753d2</a>\n- <a href=\"https://github.com/zaderlyl/sans-couleurs/commit/2a90156e31513dcafe6f3160c74c2a292ef5e6ce\">2a90156e31513d<strong>cafe</strong>6f3160c74c2a292ef5e6ce</a>",
     "image": "https://my-badges.github.io/my-badges/cafe-commit.png"
   },
   {

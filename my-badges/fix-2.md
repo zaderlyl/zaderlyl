@@ -4,8 +4,8 @@
 
 Commits:
 
-- <a href="https://github.com/zaderlyl/piscine/commit/dcbae29946bcf29e1d1fa7d708b9316a4059bd4d">dcbae29</a>: fix: Corrige la casse de la fonction lireExo
-- <a href="https://github.com/zaderlyl/piscine/commit/efc893c576a24f6e2808c6f8fe3c9c94f88b1bed">efc893c</a>: fix: Corrige des erreurs typographiques et améliore la fonction de lecture des sections
+- <a href="https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime/commit/9acdb288b69606b100fae80117bf64fc92ae34f7">9acdb28</a>: fix: Corrige le header à 1100 px et l'accessibilité des tuiles
+- <a href="https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime/commit/32550b75d544f9c7c2f4e300d2dc2de77e4c153e">32550b7</a>: fix: Rend lisibles les états de panne et ajoute un bouton Réessayer
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
