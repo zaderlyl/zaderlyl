@@ -4,11 +4,11 @@
 
 My favorite commit message words are:
 
-1. de (used 2477 times)
-2. le (used 1872 times)
-3. la (used 1641 times)
-4. les (used 1177 times)
-5. et (used 1158 times)
+1. de (used 2479 times)
+2. le (used 1876 times)
+3. la (used 1644 times)
+4. les (used 1186 times)
+5. et (used 1164 times)
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
