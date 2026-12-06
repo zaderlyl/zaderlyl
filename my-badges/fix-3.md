@@ -4,9 +4,9 @@
 
 Commits:
 
-- <a href="https://github.com/zaderlyl/piscine/commit/dee273f9911884f9d77b5e14f008c8a1b846ffb3">dee273f</a>: fix: Documente l'exo ouvert par défaut
-- <a href="https://github.com/zaderlyl/piscine/commit/eb4d4d1ff931e38287a2607b5522897e8261bc65">eb4d4d1</a>: fix: Attend la progression du serveur avant de choisir l'exo
-- <a href="https://github.com/zaderlyl/piscine/commit/37228400d02e57d1ae05539413de6e6c31cb239c">3722840</a>: fix: Ouvre le premier exo non réussi par défaut
+- <a href="https://github.com/zaderlyl/piscine/commit/04f5e410f87ad0ef6c23f784cf32babc00f77268">04f5e41</a>: fix: Rend les barres à glisser utilisables au clavier
+- <a href="https://github.com/zaderlyl/piscine/commit/f7815c91526cea5cb151d70b1933f53bb0e36e47">f7815c9</a>: fix: Corrige les défauts d'affichage de la page d'un exo
+- <a href="https://github.com/zaderlyl/piscine/commit/6b297917c4a5998cc9553ccce8cfba482a27848c">6b29791</a>: fix: Renforce le contraste des cartes verrouillées de Progression
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
