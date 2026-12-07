@@ -38,7 +38,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"de\".",
-    "body": "My favorite commit message words are:\n\n1. de (used 2503 times)\n2. le (used 1887 times)\n3. la (used 1659 times)\n4. les (used 1206 times)\n5. et (used 1187 times)",
+    "body": "My favorite commit message words are:\n\n1. de (used 2562 times)\n2. le (used 1911 times)\n3. la (used 1744 times)\n4. les (used 1222 times)\n5. et (used 1211 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -73,7 +73,7 @@
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/356075a156c9db2f96bc2736bee5b007a3c4bb94\">356075a</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/caa00175f7df4018f85b846b34998f1557bb0a75\">caa0017</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/d33d0eff34eb18253bfe3ed13e583de452e39091\">d33d0ef</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/659e86f9ad910a81a8e7e97599db56276ce7a370\">659e86f</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/6a736b50c446b3f7d5eb6a2e8fb38c28d63b10bf\">6a736b5</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/1c91b63b763e0263b39e1d9266286c77e4de4fb8\">1c91b63</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/a0fdef4bb60b45e2e5397514a87358cde1db6ba6\">a0fdef4</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/1c6979e9a3485927955de72d09f7f621d7018d1e\">1c6979e</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/4bca16771b6383dec85431b5d2ad462e891e871d\">4bca167</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/afa583b4003889fc2b47580f9fed85ac13e601c9\">afa583b</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/188504ca90004e2fe643e936407b6712e3e314b9\">188504c</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/434c76ef324be9b09cf3b8dd83ee6779ef0f76b4\">434c76e</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
@@ -108,7 +108,7 @@
     "id": "cosmetic-commit",
     "tier": 0,
     "desc": "I made cosmetic commit.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/repolink/commit/484d4e5511e27f74bc689dc1de244216135dae8f\">484d4e5</a>\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/8f42d899ef36912348af6cad1904abb0127dd150\">8f42d89</a>\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/70820e2b38f2499428667362caf43436559a12fd\">70820e2</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/edf4f0feccff871eb2d6182711923e36136f41f0\">edf4f0f</a>\n- <a href=\"https://github.com/zaderlyl/repolink/commit/484d4e5511e27f74bc689dc1de244216135dae8f\">484d4e5</a>\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/8f42d899ef36912348af6cad1904abb0127dd150\">8f42d89</a>\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/70820e2b38f2499428667362caf43436559a12fd\">70820e2</a>",
     "image": "https://my-badges.github.io/my-badges/cosmetic-commit.png"
   },
   {
@@ -178,7 +178,7 @@
     "id": "this-is-fine",
     "tier": 0,
     "desc": "I merged a PR with failing checks",
-    "body": "Pull requests:\n\n- <a href=\"https://github.com/zaderlyl/piscine/pull/47\">#47</a>: chore: Ajoute le débrief hebdomadaire sur Discord",
+    "body": "Pull requests:\n\n- <a href=\"https://github.com/zaderlyl/piscine/pull/47\">#47</a>: chore: Ajoute le débrief hebdomadaire sur Discord\n- <a href=\"https://github.com/zaderlyl/piscine/pull/243\">#243</a>: feat: Page Compte (infos, classe, code de récupération, export, déconnexion)\n- <a href=\"https://github.com/zaderlyl/piscine/pull/244\">#244</a>: feat: Réglages de la page Compte (thème, taille du texte, Emmet, brouillons)\n- <a href=\"https://github.com/zaderlyl/piscine/pull/245\">#245</a>: feat: Actions sensibles de la page Compte (infos, mot de passe, suppression)\n- <a href=\"https://github.com/zaderlyl/piscine/pull/246\">#246</a>: fix: Corrige les derniers défauts d'affichage de la page d'un exo\n- <a href=\"https://github.com/zaderlyl/piscine/pull/247\">#247</a>: feat: Accueil connecté aligné sur le wireframe (largeur, sous-titre, pastille de session)\n- <a href=\"https://github.com/zaderlyl/piscine/pull/249\">#249</a>: fix: Accessibilité clavier (ordre de Tab sur Progression, sortie du plein écran)\n- <a href=\"https://github.com/zaderlyl/piscine/pull/250\">#250</a>: feat: Accès sans session, bannière de session et pages Exos / Practice\n- <a href=\"https://github.com/zaderlyl/piscine/pull/253\">#253</a>: feat: Refaire les exos non validés depuis la page Practice\n- <a href=\"https://github.com/zaderlyl/piscine/pull/254\">#254</a>: feat: Page Aide avec des sites d'aide par module, ouverts dans l'application\n- <a href=\"https://github.com/zaderlyl/piscine/pull/255\">#255</a>: feat: Salle de la session affichée dans la pastille « Session ouverte »",
     "image": "https://my-badges.github.io/my-badges/this-is-fine.png"
   },
   {
@@ -187,5 +187,12 @@
     "desc": "I committed on Friday the 13th, One… By One…",
     "body": "Commits:\n\n- <a href=\"https://github.com/Bebbou/R.308---Multimedia/commit/addad2fa61814b8f0e2621e17e66bff9218f8cf1\">addad2f</a>\n- <a href=\"https://github.com/Bebbou/R.308---Multimedia/commit/6f28f88845352d2cfd7e5432e4d686db40a4138a\">6f28f88</a>\n- <a href=\"https://github.com/Bebbou/R.308---Multimedia/commit/2b755da2dec50270562cc22f54d49682538d6493\">2b755da</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/777dc24d727fc43bcf4f68e2d43f093e1ca3037d\">777dc24</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/90d489e16b0fc0cbff55d8a45a8d113e01430f8c\">90d489e</a>\n- <a href=\"https://github.com/Bebbou/R.308---Multimedia/commit/61eeba9b4db4a4dd672dfc1cebdd01d46fee0e39\">61eeba9</a>\n- <a href=\"https://github.com/Bebbou/R.308---Multimedia/commit/6bf3c90265dcc87bf13ca0fa0e3f307ac4438ea0\">6bf3c90</a>\n- <a href=\"https://github.com/Bebbou/R.308---Multimedia/commit/70267f59df5b447eb7846e80508948c7689d3a0c\">70267f5</a>\n- <a href=\"https://github.com/Bebbou/R.308---Multimedia/commit/6a841d04bf34c6365f1573ebc3e3d5de495ebd66\">6a841d0</a>",
     "image": "https://my-badges.github.io/my-badges/friday-13.png"
+  },
+  {
+    "id": "fix-4",
+    "tier": 3,
+    "desc": "I did 4 sequential fixes.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/f7309de563b0add366becefd172173e57e5c9996\">f7309de</a>: fix: Améliore le terminal Git (historique des commandes, mots entiers, graphes lisibles)\n- <a href=\"https://github.com/zaderlyl/piscine/commit/14d3c135806513c4b344fe448f0c43bd08eb9486\">14d3c13</a>: fix: Place la mission des exos Git dans la colonne de gauche\n- <a href=\"https://github.com/zaderlyl/piscine/commit/3d32d95b9fdc5850e944657de207dfb54450bd62\">3d32d95</a>: fix: Masque le rond du menu sans compte et fait disparaître l'alerte « Comptes indisponibles »\n- <a href=\"https://github.com/zaderlyl/piscine/commit/cf5a1fe477e790bdcf31f1354c75fc1d3daf623f\">cf5a1fe</a>: fix: Clarifie le libellé des variables du visualiseur (utilisée, jamais utilisée)",
+    "image": "https://my-badges.github.io/my-badges/fix-4.png"
   }
 ]
