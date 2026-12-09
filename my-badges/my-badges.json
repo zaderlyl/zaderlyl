@@ -24,7 +24,7 @@
     "id": "chore-commit",
     "tier": 0,
     "desc": "I did a little housekeeping! 🧹",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime/commit/3ad6c01b4f93f4e737f5e24c58ce01e9bf4e1950\">3ad6c01</a>: chore: Fusionne origin/main dans main",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/ARCH/commit/bcf1f6d2d41816bfb15bca745d4eb1b595fd83a5\">bcf1f6d</a>: chore: Sert Three.js en local sans dépendre d'Internet",
     "image": "https://my-badges.github.io/my-badges/chore-commit.png"
   },
   {
@@ -38,7 +38,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"de\".",
-    "body": "My favorite commit message words are:\n\n1. de (used 2577 times)\n2. le (used 1932 times)\n3. la (used 1760 times)\n4. les (used 1235 times)\n5. et (used 1219 times)",
+    "body": "My favorite commit message words are:\n\n1. de (used 2584 times)\n2. le (used 1957 times)\n3. la (used 1774 times)\n4. les (used 1238 times)\n5. et (used 1225 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {

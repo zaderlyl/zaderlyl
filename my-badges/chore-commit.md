@@ -4,7 +4,7 @@
 
 Commits:
 
-- <a href="https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime/commit/3ad6c01b4f93f4e737f5e24c58ce01e9bf4e1950">3ad6c01</a>: chore: Fusionne origin/main dans main
+- <a href="https://github.com/zaderlyl/ARCH/commit/bcf1f6d2d41816bfb15bca745d4eb1b595fd83a5">bcf1f6d</a>: chore: Sert Three.js en local sans dépendre d'Internet
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
