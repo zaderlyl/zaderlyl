@@ -47,8 +47,8 @@ Tous mes dépôts publics, triés par dernière modification. Se met à jour tou
 
 | Projet | Description | Stack |
 |---|---|---|
-| **[ARCH](https://github.com/zaderlyl/ARCH)** | _(pas encore de description)_ | <img src="https://cdn.simpleicons.org/javascript/FF9100" width="28" height="28" alt="javascript" title="javascript"> |
 | **[piscine](https://github.com/zaderlyl/piscine)** | Plateforme web d'exercices appliqués pour le programme MMI (HTML, CSS, JS, PHP…) : éditeur, tests automatiques et entraide entre pairs. | <img src="https://cdn.simpleicons.org/javascript/FF9100" width="28" height="28" alt="javascript" title="javascript"> ![★](https://img.shields.io/badge/★%202-0D1117?style=flat-square&labelColor=0D1117&color=FF9100) |
+| **[ARCH](https://github.com/zaderlyl/ARCH)** | _(pas encore de description)_ | <img src="https://cdn.simpleicons.org/javascript/FF9100" width="28" height="28" alt="javascript" title="javascript"> |
 | **[MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime](https://github.com/zaderlyl/MMI2---SAE-303-Concevoir-des-visualisations-de-donnees-pour-le-web-et-un-support-anime)** | PolyGarden — dashboard et mode AR des mesures du sol du jardin de l'IUT de Béziers (SAÉ 3.03, tracker T10 Nord-est) | <img src="https://cdn.simpleicons.org/javascript/FF9100" width="28" height="28" alt="javascript" title="javascript"> |
 | **[Spoti-Stat](https://github.com/zaderlyl/Spoti-Stat)** | Tableau de bord de statistiques d'écoute (Last.fm et Deezer), mis à jour automatiquement. | <img src="https://cdn.simpleicons.org/javascript/FF9100" width="28" height="28" alt="javascript" title="javascript"> |
 | **[portfolio](https://github.com/zaderlyl/portfolio)** | Portfolio de Lilian Cornet — étudiant BUT MMI, développeur web et designer d'interfaces | <img src="https://cdn.simpleicons.org/html5/FF9100" width="28" height="28" alt="html5" title="html5"> |
