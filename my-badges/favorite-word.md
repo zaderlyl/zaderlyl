@@ -4,9 +4,9 @@
 
 My favorite commit message words are:
 
-1. de (used 2584 times)
-2. le (used 1957 times)
-3. la (used 1774 times)
+1. de (used 2587 times)
+2. le (used 1961 times)
+3. la (used 1775 times)
 4. les (used 1238 times)
 5. et (used 1225 times)
 
