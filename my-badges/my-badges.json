@@ -24,7 +24,7 @@
     "id": "chore-commit",
     "tier": 0,
     "desc": "I did a little housekeeping! 🧹",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/ARCH/commit/bcf1f6d2d41816bfb15bca745d4eb1b595fd83a5\">bcf1f6d</a>: chore: Sert Three.js en local sans dépendre d'Internet",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/tour-autobattler/commit/4b38132882a1c475eb65f7c5c2fdd8d05040d8f6\">4b38132</a>: chore: Initialise le projet Phaser",
     "image": "https://my-badges.github.io/my-badges/chore-commit.png"
   },
   {
@@ -38,7 +38,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"de\".",
-    "body": "My favorite commit message words are:\n\n1. de (used 2587 times)\n2. le (used 1961 times)\n3. la (used 1775 times)\n4. les (used 1238 times)\n5. et (used 1225 times)",
+    "body": "My favorite commit message words are:\n\n1. de (used 2589 times)\n2. le (used 1964 times)\n3. la (used 1776 times)\n4. les (used 1239 times)\n5. et (used 1227 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -73,7 +73,7 @@
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/piscine/commit/a0fdef4bb60b45e2e5397514a87358cde1db6ba6\">a0fdef4</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/1c6979e9a3485927955de72d09f7f621d7018d1e\">1c6979e</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/4bca16771b6383dec85431b5d2ad462e891e871d\">4bca167</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/afa583b4003889fc2b47580f9fed85ac13e601c9\">afa583b</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/188504ca90004e2fe643e936407b6712e3e314b9\">188504c</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/434c76ef324be9b09cf3b8dd83ee6779ef0f76b4\">434c76e</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/tour-autobattler/commit/8639d6fa2b5840f9e1b3efe1e245a698a1262d58\">8639d6f</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/a0fdef4bb60b45e2e5397514a87358cde1db6ba6\">a0fdef4</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/1c6979e9a3485927955de72d09f7f621d7018d1e\">1c6979e</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/4bca16771b6383dec85431b5d2ad462e891e871d\">4bca167</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/afa583b4003889fc2b47580f9fed85ac13e601c9\">afa583b</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/188504ca90004e2fe643e936407b6712e3e314b9\">188504c</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
