@@ -38,7 +38,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"de\".",
-    "body": "My favorite commit message words are:\n\n1. de (used 2589 times)\n2. le (used 1964 times)\n3. la (used 1776 times)\n4. les (used 1239 times)\n5. et (used 1227 times)",
+    "body": "My favorite commit message words are:\n\n1. de (used 2589 times)\n2. le (used 1965 times)\n3. la (used 1780 times)\n4. les (used 1239 times)\n5. et (used 1229 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -73,14 +73,14 @@
     "id": "evening-commits",
     "tier": 0,
     "desc": "I commit in the evening.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/tour-autobattler/commit/8639d6fa2b5840f9e1b3efe1e245a698a1262d58\">8639d6f</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/a0fdef4bb60b45e2e5397514a87358cde1db6ba6\">a0fdef4</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/1c6979e9a3485927955de72d09f7f621d7018d1e\">1c6979e</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/4bca16771b6383dec85431b5d2ad462e891e871d\">4bca167</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/afa583b4003889fc2b47580f9fed85ac13e601c9\">afa583b</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/188504ca90004e2fe643e936407b6712e3e314b9\">188504c</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/tour-autobattler/commit/ace1a331c5ea933d798edd17dd4788bd8755417a\">ace1a33</a>\n- <a href=\"https://github.com/zaderlyl/tour-autobattler/commit/8639d6fa2b5840f9e1b3efe1e245a698a1262d58\">8639d6f</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/a0fdef4bb60b45e2e5397514a87358cde1db6ba6\">a0fdef4</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/1c6979e9a3485927955de72d09f7f621d7018d1e\">1c6979e</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/4bca16771b6383dec85431b5d2ad462e891e871d\">4bca167</a>\n- <a href=\"https://github.com/zaderlyl/piscine/commit/afa583b4003889fc2b47580f9fed85ac13e601c9\">afa583b</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
   },
   {
     "id": "midnight-commits",
     "tier": 0,
     "desc": "I commit at midnight.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/4e9208e57fb56dec531e99afdda8948c01d77168\">4e9208e</a>\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/cf15eef05f95fff30e14fa56e2390d989a7b9f3e\">cf15eef</a>\n- <a href=\"https://github.com/zaderlyl/phaser-ui-editor/commit/904bed7b93bdf5b0e9c9cfb661cee65abfe95cb6\">904bed7</a>\n- <a href=\"https://github.com/zaderlyl/zaderlyl/commit/7e6f8008580f6ba0018faee20d36993c8e61b8d2\">7e6f800</a>\n- <a href=\"https://github.com/zaderlyl/sans-couleurs/commit/985943fd858c1058f281d749e9faf8d6623f759d\">985943f</a>\n- <a href=\"https://github.com/zaderlyl/Nothing-OS/commit/5642792eccb9e07151758093e60434c921b38ba6\">5642792</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/zaderlyl/tour-autobattler/commit/eadc6501e276f9c449306bf957613ca7419af491\">eadc650</a>\n- <a href=\"https://github.com/zaderlyl/tour-autobattler/commit/966fa8c06996d771be370c2e11c53c51f9b784a2\">966fa8c</a>\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/4e9208e57fb56dec531e99afdda8948c01d77168\">4e9208e</a>\n- <a href=\"https://github.com/zaderlyl/glass_garden/commit/cf15eef05f95fff30e14fa56e2390d989a7b9f3e\">cf15eef</a>\n- <a href=\"https://github.com/zaderlyl/phaser-ui-editor/commit/904bed7b93bdf5b0e9c9cfb661cee65abfe95cb6\">904bed7</a>\n- <a href=\"https://github.com/zaderlyl/zaderlyl/commit/7e6f8008580f6ba0018faee20d36993c8e61b8d2\">7e6f800</a>",
     "image": "https://my-badges.github.io/my-badges/midnight-commits.png"
   },
   {
